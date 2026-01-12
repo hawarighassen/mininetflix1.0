@@ -1,11 +1,17 @@
+# Data and models
 /data/
-/spark/
-/db/
-/api/__pycache__/
-/frontend/react-vite/node_modules/
-/frontend/react-vite/dist/
-.env
 *.csv
 *.parquet
 *.zip
+
+# Python
+**/__pycache__/
+.env
+
+# Node
+node_modules/
+dist/
+.DS_Store
+
+# Infrastructure
 *.lock
